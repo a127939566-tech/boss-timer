@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>澤大帥哥自製BOSS紀錄器</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>澤大帥哥自製BOSS紀錄器</h1>
+
+  <div class="controls">
+    <button id="btn-xianren" onclick="setBossType('xianren')">仙人娃娃</button>
+    <button id="btn-balrog" onclick="setBossType('balrog')">巴洛古</button>
+    <input type="number" id="channelInput" placeholder="輸入頻道號碼" />
+    <button onclick="startTimer()">新增頻道</button>
+    <button onclick="decreaseAllChannels()">全部頻道 -1</button>
+  </div>
+
+  <div id="timers"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
